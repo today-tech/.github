@@ -2,7 +2,7 @@
 
 面向 Java 开发者的开源框架与开发工具。
 
-[官方网站](https://today-tech.cn/) · [框架文档](https://today-tech.cn/today-infrastructure/)
+[官方网站](https://today-tech.cn) · [基础框架文档](https://today-infra.cn/docs)
 
 ## 框架
 
